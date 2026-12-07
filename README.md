@@ -1,6 +1,6 @@
 ### Hi, I'm Micah
 
-I study electrical engineering at the University of Maryland (class of 2030) and build embedded systems and robots.
+I study electrical engineering at the University of Maryland (B.S. EE 2029) and build embedded systems and robots.
 
 - **[meandelman.com](https://meandelman.com)**: my portfolio, with each project drawn as an interactive block diagram ([source](https://github.com/micah-andelman/meandelman))
 - **[ENES100 OTV](https://meandelman.com/otv)**: an autonomous water-sampling robot; on an eight-person team, I designed its entire electrical subsystem and implemented my navigation code with sketches from teammates ([code](https://github.com/micah-andelman/enes100-otv))
