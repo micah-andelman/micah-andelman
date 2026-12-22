@@ -1,13 +1,39 @@
-### Hi, I'm Micah
+<a href="https://meandelman.com"><img src=".github/banner.png" alt="Micah Andelman" width="100%"></a>
 
-I study electrical engineering at the University of Maryland (B.S. EE 2029) and build embedded systems and robots.
+<p align="center">Electrical engineering at the University of Maryland. I build robots, wearables and software tools.</p>
 
-- **[meandelman.com](https://meandelman.com)**: my portfolio, with each project drawn as an interactive block diagram ([source](https://github.com/micah-andelman/meandelman))
-- **[ENES100 OTV](https://meandelman.com/otv)**: an autonomous water-sampling robot; on an eight-person team, I designed its entire electrical subsystem and implemented my navigation code with sketches from teammates ([code](https://github.com/micah-andelman/enes100-otv))
-- **[BrimCam](https://meandelman.com/brimcam)**: a camera in a cap's brim that estimates the macros in my dining-hall meals (in progress)
-- **[Pluto](https://meandelman.com/pluto)**: a personal agent I texted on Telegram, with tools for my calendar, email, Canvas, grades and the campus buses
-- **[Hippocampus](https://meandelman.com/hippocampus)**: an open-source app that shows what Claude Code remembers about you and lets Claude Code, the Claude desktop app and ChatGPT search it, with an optional remote mode for Claude Duet and claude.ai; on PyPI ([code](https://github.com/micah-andelman/hippocampus), [live demo](https://hippocampus.meandelman.com))
-- **[Science Library](https://meandelman.com/science)**: a passion project, about 100 pictures of real things, from a black hole to a virus, drawn live in the browser from the science behind them ([open it](https://science.meandelman.com))
-- **[BuildFest](https://meandelman.com/buildfest)**: 1st place of 44 teams with a 988-training insights tool for EveryMind, a Maryland mental health nonprofit
+<p align="center">
+  <a href="https://meandelman.com">Portfolio</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/micah-andelman">LinkedIn</a> &nbsp;&nbsp;&nbsp;
+  <a href="https://meandelman.com/micahandelman-resume.pdf">Résumé</a> &nbsp;&nbsp;&nbsp;
+  <a href="mailto:micah@meandelman.com">micah@meandelman.com</a>
+</p>
 
-[micah@meandelman.com](mailto:micah@meandelman.com) · [LinkedIn](https://www.linkedin.com/in/micah-andelman)
+<p align="center">
+  <a href="https://meandelman.com/otv"><img src=".github/otv.png" alt="ENES100 OTV: the robot in the arena" width="32.5%"></a>
+  <a href="https://meandelman.com/brimcam"><img src=".github/brimcam.png" alt="BrimCam: a 3D model of the cap" width="32.5%"></a>
+  <a href="https://meandelman.com/hippocampus"><img src=".github/hippocampus.png" alt="Hippocampus: memories as points on a 3D brain" width="32.5%"></a>
+  <a href="https://meandelman.com/buildfest"><img src=".github/buildfest.png" alt="BuildFest: the EveryMind dashboard" width="32.5%"></a>
+  <a href="https://meandelman.com/pluto"><img src=".github/pluto.png" alt="Pluto: a chat with the agent" width="32.5%"></a>
+  <a href="https://meandelman.com/science"><img src=".github/science.png" alt="Science Library: a black hole" width="32.5%"></a>
+</p>
+
+### Now
+
+- **[BrimCam](https://meandelman.com/brimcam)**: a camera in the brim of a cap that photographs my dining-hall trays, and a Python server that names each item and totals the macros from UMD's labels. The camera board and battery work; I'm writing the capture firmware.
+- **[Hippocampus](https://github.com/micah-andelman/hippocampus)**: an open-source app that puts an AI assistant's memory files on a 3D brain made from real MRI data. It searches 100,000 messages in about 3 ms and needs nothing but Python. [Try the demo](https://hippocampus.meandelman.com).
+- **[Science Library](https://science.meandelman.com)**: a passion project, about 100 pictures of real things, from a black hole to a virus, drawn live in the browser from the science behind them.
+
+### Built
+
+- **[ENES100 OTV](https://github.com/micah-andelman/enes100-otv)**: an autonomous water-sampling robot. On an eight-person team, I designed the entire electrical subsystem and implemented my navigation code with subsystem sketches from my teammates. It scored 200 of 200 points across both final full runs.
+- **[BuildFest](https://meandelman.com/buildfest)**: a 988-training insights tool for EveryMind, a Maryland mental health nonprofit. 1st of 44 teams, and EveryMind's Choice.
+- **[Pluto](https://meandelman.com/pluto)**: a personal agent I texted on Telegram, with 36 tool modules for my email, calendar, Canvas, grades and the campus buses.
+
+### Tools
+
+<table>
+  <tr><td><b>Languages</b></td><td>Python, C, C++, Java, MATLAB, JavaScript</td></tr>
+  <tr><td><b>Hardware</b></td><td>Arduino, ESP32-S3, motor drivers, sensors, soldering</td></tr>
+  <tr><td><b>Software</b></td><td>Git, SQLite, three.js, MCP, Fly.io, Claude Code</td></tr>
+</table>
