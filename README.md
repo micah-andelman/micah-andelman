@@ -20,20 +20,20 @@
 
 ### Now
 
-- **[BrimCam](https://meandelman.com/brimcam)**: a camera in the brim of a cap that photographs my dining-hall trays, and a Python server that names each item and totals the macros from UMD's labels. The camera board and battery work; I'm writing the capture firmware.
-- **[Hippocampus](https://github.com/micah-andelman/hippocampus)**: an open-source app that puts an AI assistant's memory files on a 3D brain made from real MRI data. It searches 100,000 messages in about 3 ms and needs nothing but Python. [Try the demo](https://hippocampus.meandelman.com).
+- **[BrimCam](https://meandelman.com/brimcam)**: a solo camera cap in progress for dining-hall trays. Its Python server matched 5 of 6 foods to UMD's labels in a first test. The camera board and battery work; I'm writing the capture firmware.
+- **[Hippocampus](https://github.com/micah-andelman/hippocampus)**: an open-source app that puts an AI assistant's memory files on a 3D brain made from an MRI template. It searches 100,000 messages in under a tenth of a second and needs nothing but Python. [Try the demo](https://hippocampus.meandelman.com).
 - **[Science Library](https://science.meandelman.com)**: a passion project, about 100 pictures of real things, from a black hole to a virus, drawn live in the browser from the science behind them.
 
 ### Built
 
-- **[ENES100 OTV](https://github.com/micah-andelman/enes100-otv)**: an autonomous water-sampling robot. On an eight-person team, I designed the entire electrical subsystem and implemented my navigation code with subsystem sketches from my teammates. It scored 200 of 200 points across both final full runs.
+- **[ENES100 OTV](https://github.com/micah-andelman/enes100-otv)**: an autonomous water-sampling robot. On an eight-person team, I designed the entire electrical subsystem and implemented my navigation code with subsystem sketches from my teammates. Only robot in its section to finish the full course: a perfect 120 of 120 in 3 min 13 s.
 - **[BuildFest](https://meandelman.com/buildfest)**: a 988-training insights tool for EveryMind, a Maryland mental health nonprofit. 1st of 44 teams, and EveryMind's Choice.
 - **[Pluto](https://meandelman.com/pluto)**: a personal agent I texted on Telegram, with 36 tool modules for my email, calendar, Canvas, grades and the campus buses.
 
 ### Tools
 
 <table>
-  <tr><td><b>Languages</b></td><td>Python, C, C++, Java, MATLAB, JavaScript</td></tr>
+  <tr><td><b>Languages</b></td><td>Python, C, C++, Java, MATLAB</td></tr>
   <tr><td><b>Hardware</b></td><td>Arduino, ESP32-S3, motor drivers, sensors, soldering</td></tr>
-  <tr><td><b>Software</b></td><td>Git, SQLite, three.js, MCP, Fly.io, Claude Code</td></tr>
+  <tr><td><b>Software</b></td><td>Git, SQLite, MCP, Fly.io, Claude Code</td></tr>
 </table>
