@@ -20,9 +20,9 @@
 
 ### Now
 
-- **[BrimCam](https://meandelman.com/brimcam)**: a solo camera cap in progress for dining-hall trays. Its Python server matched 5 of 6 foods to UMD's labels in a first test. The camera board and battery work; I'm writing the capture firmware.
+- **[BrimCam](https://meandelman.com/brimcam)**: a solo camera cap in progress for dining-hall trays. Its Python server matched 5 of 6 foods to UMD's labels in a first test. The camera board and server have each been tested on their own; next is the capture firmware.
 - **[Hippocampus](https://github.com/micah-andelman/hippocampus)**: an open-source app that puts an AI assistant's memory files on a 3D brain made from an MRI template. It searches 100,000 messages in under a tenth of a second and needs nothing but Python. [Try the demo](https://hippocampus.meandelman.com).
-- **[Science Library](https://science.meandelman.com)**: a passion project, about 100 pictures of real things, from a black hole to a virus, drawn live in the browser from the science behind them.
+- **[Science Library](https://science.meandelman.com)**: a passion project, more than 130 pictures of real things, from a black hole to a virus, drawn live in the browser from the science behind them.
 
 ### Built
 
